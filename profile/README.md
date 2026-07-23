@@ -22,7 +22,7 @@ The platform is **composed, not monolithic** — and largely **open source**, pr
 | [`otomata-mcp`](https://github.com/otomata-tech/otomata-mcp) | Common base for Otomata MCP servers — doctrines, runs, scoped RBAC, call logging |
 | [`france-opendata`](https://github.com/otomata-tech/france-opendata) | French public-data clients (Sirene, INPI, BODACC, DVF…) |
 | [`o-browser`](https://github.com/otomata-tech/o-browser) | Python browser automation (Patchright / remote CDP) |
-| [`oto-memento`](https://github.com/otomata-tech/oto-memento) | Structured, sourced knowledge substrate for agents (MCP) · Apache-2.0 |
+| [`oto-memento`](https://github.com/otomata-tech/oto-memento) | Memento — knowledge substrate of the platform (extraction from oto-backend in progress) |
 
 ### Products
 
