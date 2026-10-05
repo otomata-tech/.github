@@ -10,7 +10,6 @@ The platform is **composed, not monolithic** — and largely **open source**, pr
 |------|------|
 | [`oto-backend`](https://github.com/otomata-tech/oto-backend) | **The backend** — encrypted credential vault, orgs, connectors, doctrine, monitoring. Two faces: MCP + REST. The center of the platform. |
 | [`oto-dashboard`](https://github.com/otomata-tech/oto-dashboard) | **Product dashboard** for the backend (Vue 3 + shadcn-vue + Tailwind, Logto PKCE). |
-| [`oto`](https://github.com/otomata-tech/oto) | Architecture doctrine — overview + decisions. Public entry point. |
 
 ### Building blocks
 
