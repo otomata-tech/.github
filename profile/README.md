@@ -1,32 +1,28 @@
 # Otomata
 
-We build **Oto** — a B2B automation toolkit that gives AI assistants real tools: company & people intelligence, prospecting, CRM, messaging, French open data, and a structured knowledge base. Everything is exposed over the **Model Context Protocol (MCP)**, so it works across Claude, ChatGPT and other LLMs.
+AI engineering studio based in Marseille, France. We build AI agents and custom software for businesses: assistants that work from a team's knowledge and act in its tools, over the **Model Context Protocol (MCP)**, with any model.
 
-The platform is **composed, not monolithic** — and largely **open source**, product core included.
+### Oto
 
-### Platform (open source)
+Our product, **Oto**, is the company workspace for AI assistants. It now lives in its own organization: **[github.com/oto-now](https://github.com/oto-now)**, live at **[oto.now](https://oto.now)**.
+
+The first version stays here and runs [oto.cx](https://oto.cx):
 
 | Repo | What |
 |------|------|
-| [`oto-backend`](https://github.com/otomata-tech/oto-backend) | **The backend** — encrypted credential vault, orgs, connectors, doctrine, monitoring. Two faces: MCP + REST. The center of the platform. |
-| [`oto-dashboard`](https://github.com/otomata-tech/oto-dashboard) | **Product dashboard** for the backend (Vue 3 + shadcn-vue + Tailwind, Logto PKCE). |
+| [`oto-backend`](https://github.com/otomata-tech/oto-backend) | The Oto 1 backend: credential vault, organizations, connectors, monitoring. Two faces: MCP and REST. |
+| [`oto-runner`](https://github.com/otomata-tech/oto-runner) | External worker for hosted runs. |
+| [`oto-cli`](https://github.com/otomata-tech/oto-cli) | Business-automation CLI, for humans and agents. |
+| [`oto-plugin`](https://github.com/otomata-tech/oto-plugin) | Claude Code plugin: auto-configured MCP connector. |
+| [`oto-claude-tag-template`](https://github.com/otomata-tech/oto-claude-tag-template) | Template to plug Oto into Claude in Slack. |
 
 ### Building blocks
 
 | Repo | What |
 |------|------|
-| [`oto-core`](https://github.com/otomata-tech/oto-core) | Connector library (`oto.tools`) |
-| [`oto-cli`](https://github.com/otomata-tech/oto-cli) | Business-automation CLI, for humans and agents |
-| [`oto-plugin`](https://github.com/otomata-tech/oto-plugin) | Claude Code plugin — auto-configured MCP connector |
-| [`otomata-mcp`](https://github.com/otomata-tech/otomata-mcp) | Common base for Otomata MCP servers — doctrines, runs, scoped RBAC, call logging |
-| [`france-opendata`](https://github.com/otomata-tech/france-opendata) | French public-data clients (Sirene, INPI, BODACC, DVF…) |
-| [`o-browser`](https://github.com/otomata-tech/o-browser) | Python browser automation (Patchright / remote CDP) |
-| [`oto-memento`](https://github.com/otomata-tech/oto-memento) | Memento — knowledge substrate of the platform (extraction from oto-backend in progress) |
+| [`france-opendata`](https://github.com/otomata-tech/france-opendata) | French public-data clients (Sirene, INPI, BODACC, DVF…). |
+| [`o-browser`](https://github.com/otomata-tech/o-browser) | Browser automation (Patchright, remote CDP). |
+| [`mento`](https://github.com/otomata-tech/mento) | Record meetings and transcribe them with speaker diarization. Claude Code plugin. |
+| [`agent-data-template`](https://github.com/otomata-tech/agent-data-template) | Data template for a conversational agent instance. |
 
-### Products
-
-- **[oto.cx](https://oto.cx)** — the Oto toolkit.
-- **[mento.cc](https://mento.cc)** — Memento, hosted.
-- **academy.otomata.tech** — AI-adoption & change-management academy.
-
-—  [otomata.tech](https://otomata.tech)
+— [otomata.tech](https://otomata.tech) · [oto.now](https://oto.now) · [academy.otomata.tech](https://academy.otomata.tech)
