@@ -12,7 +12,6 @@ The first version stays here and runs [oto.cx](https://oto.cx):
 |------|------|
 | [`oto-backend`](https://github.com/otomata-tech/oto-backend) | The Oto 1 backend: credential vault, organizations, connectors, monitoring. Two faces: MCP and REST. |
 | [`oto-runner`](https://github.com/otomata-tech/oto-runner) | External worker for hosted runs. |
-| [`oto-cli`](https://github.com/otomata-tech/oto-cli) | Business-automation CLI, for humans and agents. |
 | [`oto-plugin`](https://github.com/otomata-tech/oto-plugin) | Claude Code plugin: auto-configured MCP connector. |
 | [`oto-claude-tag-template`](https://github.com/otomata-tech/oto-claude-tag-template) | Template to plug Oto into Claude in Slack. |
 
